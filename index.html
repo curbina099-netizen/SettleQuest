@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- TailwindCSS CDN (según tu requisito) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fuente moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <title>SettleQuest — Instálate rápido, barato y con comunidad</title>
+  <meta name="description" content="SettleQuest ayuda a profesionales expatriados a instalarse en una nueva ciudad de forma rápida y económica con retos diarios, mapa práctico y comunidad de apoyo." />
+
+  <style>
+    :root { color-scheme: light; }
+    html, body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+  </style>
+</head>
+
+<body class="bg-white text-slate-900">
+  <!-- Top bar -->
+  <header class="sticky top-0 z-50 backdrop-blur bg-white/80 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="h-16 flex items-center justify-between">
+        <a href="#inicio" class="flex items-center gap-3">
+          <div class="h-9 w-9 rounded-xl bg-gradient-to-br from-indigo-600 to-fuchsia-600"></div>
+          <div class="leading-tight">
+            <div class="font-extrabold tracking-tight">SettleQuest</div>
+            <div class="text-xs text-slate-500">Retos diarios para asentarte</div>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6 text-sm text-slate-600">
+          <a class="hover:text-slate-900" href="#como-funciona">Cómo funciona</a>
+          <a class="hover:text-slate-900" href="#beneficios">Beneficios</a>
+          <a class="hover:text-slate-900" href="#para-quien">Para quién</a>
+          <a class="hover:text-slate-900" href="#faq">FAQ</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="#contacto" class="hidden sm:inline-flex px-4 py-2 rounded-xl border border-slate-300 text-sm font-semibold hover:bg-slate-50">
+            Pedir acceso
+          </a>
+          <a href="#contacto" class="inline-flex px-4 py-2 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800">
+            Únete a la lista
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="relative overflow-hidden">
+    <!-- Fondo con degradados -->
+    <div class="absolute inset-0">
+      <div class="absolute -top-40 -left-40 h-[520px] w-[520px] rounded-full bg-indigo-500/20 blur-3xl"></div>
+      <div class="absolute -bottom-52 -right-40 h-[520px] w-[520px] rounded-full bg-fuchsia-500/20 blur-3xl"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-white via-white to-slate-50"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-16 sm:pt-20 sm:pb-24">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-slate-200 bg-white text-xs font-semibold text-slate-700">
+            <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+            Beta privada · Barcelona primero, luego global
+          </div>
+
+          <h1 class="mt-5 text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight">
+            Instálate en tu nueva ciudad <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-fuchsia-600">en 30 días</span>
+            sin gastar de más.
+          </h1>
+
+          <p class="mt-5 text-lg text-slate-600 max-w-xl">
+            SettleQuest te guía con retos diarios sencillos, rutas baratas y micro-acciones que te ayudan a explorar,
+            resolver lo básico y conectar con una comunidad de expatriados que se apoya de verdad.
+          </p>
+
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a href="#contacto" class="inline-flex justify-center items-center px-5 py-3 rounded-2xl bg-slate-900 text-white font-semibold hover:bg-slate-800">
+              Quiero probar SettleQuest
+            </a>
+            <a href="#como-funciona" class="inline-flex justify-center items-center px-5 py-3 rounded-2xl border border-slate-300 font-semibold text-slate-800 hover:bg-white">
+              Ver cómo funciona
+            </a>
+          </div>
+
+          <div class="mt-8 grid grid-cols-3 gap-3 max-w-xl">
+            <div class="p-3 rounded-2xl border border-slate-200 bg-white">
+              <div class="text-sm font-bold">Retos diarios</div>
+              <div class="text-xs text-slate-500 mt-1">30–60 min</div>
+            </div>
+            <div class="p-3 rounded-2xl border border-slate-200 bg-white">
+              <div class="text-sm font-bold">Coste bajo</div>
+              <div class="text-xs text-slate-500 mt-1">Opciones gratuitas</div>
+            </div>
+            <div class="p-3 rounded-2xl border border-slate-200 bg-white">
+              <div class="text-sm font-bold">Comunidad</div>
+              <div class="text-xs text-slate-500 mt-1">Ayuda entre pares</div>
+            </div>
+          </div>
+
+          <div class="mt-8 text-sm text-slate-500">
+            Contacto: <a class="underline hover:text-slate-800" href="mailto:curbina099@gmail.com">curbina099@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <!-- Tarjeta visual (usa tus imágenes como decorativas) -->
+          <div class="relative rounded-3xl border border-slate-200 bg-white shadow-sm overflow-hidden">
+            <!-- Imagen superior: reemplaza src por enlace directo a .jpg/.png -->
+            <div class="relative h-56 sm:h-64">
+              <img
+                class="absolute inset-0 h-full w-full object-cover"
+                src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=80"
+                alt="Profesionales trabajando en un entorno urbano"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900/35 via-slate-900/10 to-transparent"></div>
+
+              <div class="absolute bottom-4 left-4 right-4">
+                <div class="flex items-center justify-between gap-3">
+                  <div class="px-3 py-2 rounded-2xl bg-white/90 backdrop-blur border border-white/40">
+                    <div class="text-xs text-slate-500">Reto de hoy</div>
+                    <div class="text-sm font-bold">Barrio clave + 1 trámite</div>
+                  </div>
+                  <div class="px-3 py-2 rounded-2xl bg-white/90 backdrop-blur border border-white/40 text-right">
+                    <div class="text-xs text-slate-500">Presupuesto</div>
+                    <div class="text-sm font-bold">0–5 €</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6 sm:p-7">
+              <div class="flex items-start gap-4">
+                <div class="h-11 w-11 rounded-2xl bg-gradient-to-br from-indigo-600 to-fuchsia-600"></div>
+                <div>
+                  <div class="text-base font-bold">Explora, resuelve y conecta</div>
+                  <div class="text-sm text-slate-600 mt-1">
+                    Cada reto viene con mapa, alternativas baratas y un “por qué” práctico para que avances sin agobio.
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-6 grid sm:grid-cols-3 gap-3">
+                <div class="rounded-2xl border border-slate-200 p-4">
+                  <div class="text-xs text-slate-500">Paso 1</div>
+                  <div class="font-semibold">Configura tu perfil</div>
+                </div>
+                <div class="rounded-2xl border border-slate-200 p-4">
+                  <div class="text-xs text-slate-500">Paso 2</div>
+                  <div class="font-semibold">Recibe el reto</div>
+                </div>
+                <div class="rounded-2xl border border-slate-200 p-4">
+                  <div class="text-xs text-slate-500">Paso 3</div>
+                  <div class="font-semibold">Completa y comparte</div>
+                </div>
+              </div>
+
+              <div class="mt-6 text-xs text-slate-500">
+                Nota: Sustituye las imágenes de muestra por tus enlaces directos de Freepik.
+              </div>
+            </div>
+          </div>
+
+          <!-- Mini galería decorativa (placeholders) -->
+          <div class="mt-4 grid grid-cols-2 gap-4">
+            <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white">
+              <img class="h-40 w-full object-cover"
+                   src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
+                   alt="Persona trabajando en remoto" />
+            </div>
+            <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white">
+              <img class="h-40 w-full object-cover"
+                   src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1200&q=80"
+                   alt="Ciudad y exploración urbana" />
+            </div>
+          </div>
+
+          <div class="mt-3 text-xs text-slate-500">
+            Imágenes externas proporcionadas (páginas Freepik):<br>
+            1) https://www.freepik.es/foto-gratis/hola-como-puedo-ayudarte..._27999901.htm<br>
+            2) https://www.freepik.es/foto-gratis/mujer-tiro-completo..._16693797.htm<br>
+            3) https://www.freepik.es/foto-gratis/pensativa-mujer..._20744746.htm<br>
+            4) https://www.freepik.es/foto-gratis/mujer-negocios..._7168381.htm
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo funciona -->
+  <section id="como-funciona" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-extrabold tracking-tight">Cómo funciona SettleQuest</h2>
+        <p class="mt-3 text-slate-600">
+          Un flujo simple para validar rápido la idea: retos diarios, progreso visible y apoyo de comunidad.
+        </p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-3xl border border-slate-200 bg-slate-50">
+          <div class="text-sm font-extrabold text-indigo-700">1) Personaliza</div>
+          <div class="mt-2 text-lg font-bold">Tu situación real</div>
+          <p class="mt-2 text-slate-600">
+            Ciudad, presupuesto, tiempo disponible y objetivo (hacer amigos, moverte, resolver lo básico).
+          </p>
+        </div>
+
+        <div class="p-6 rounded-3xl border border-slate-200 bg-slate-50">
+          <div class="text-sm font-extrabold text-fuchsia-700">2) Completa</div>
+          <div class="mt-2 text-lg font-bold">Retos cortos y útiles</div>
+          <p class="mt-2 text-slate-600">
+            Misiones de 30–60 minutos con rutas baratas y recomendaciones para no perder tiempo.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-3xl border border-slate-200 bg-slate-50">
+          <div class="text-sm font-extrabold text-emerald-700">3) Conecta</div>
+          <div class="mt-2 text-lg font-bold">Con gente afín</div>
+          <p class="mt-2 text-slate-600">
+            Comparte avances y recibe ayuda de expatriados que ya pasaron por lo mismo.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section id="beneficios" class="py-16 sm:py-20 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5">
+          <h2 class="text-3xl font-extrabold tracking-tight">Lo que cambia desde el día 1</h2>
+          <p class="mt-3 text-slate-600">
+            Diseñado para expatriados profesionales que quieren adaptarse rápido sin gastar de más ni sentirse solos.
+          </p>
+
+          <div class="mt-6 space-y-3 text-sm text-slate-600">
+            <div class="flex gap-3">
+              <div class="mt-1 h-5 w-5 rounded-lg bg-emerald-500/15 border border-emerald-500/30"></div>
+              <p><span class="font-semibold text-slate-800">Menos fricción:</span> sabes qué hacer hoy sin quedarte bloqueado.</p>
+            </div>
+            <div class="flex gap-3">
+              <div class="mt-1 h-5 w-5 rounded-lg bg-indigo-500/15 border border-indigo-500/30"></div>
+              <p><span class="font-semibold text-slate-800">Más ahorro:</span> rutas y alternativas económicas en cada misión.</p>
+            </div>
+            <div class="flex gap-3">
+              <div class="mt-1 h-5 w-5 rounded-lg bg-fuchsia-500/15 border border-fuchsia-500/30"></div>
+              <p><span class="font-semibold text-slate-800">Más comunidad:</span> apoyo real de gente que está en tu misma etapa.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div class="p-6 rounded-3xl bg-white border border-slate-200">
+              <div class="text-xs text-slate-500">Ejemplo de reto</div>
+              <div class="mt-1 text-lg font-bold">“Tu barrio base”</div>
+              <p class="mt-2 text-slate-600">Explora 3 calles clave, identifica un súper económico y guarda un lugar “de confianza”.</p>
+              <div class="mt-4 text-sm text-slate-500">Tiempo: 45 min · Coste: 0 €</div>
+            </div>
+
+            <div class="p-6 rounded-3xl bg-white border border-slate-200">
+              <div class="text-xs text-slate-500">Ejemplo de reto</div>
+              <div class="mt-1 text-lg font-bold">“Movimiento inteligente”</div>
+              <p class="mt-2 text-slate-600">Prueba la mejor combinación para tu rutina: bus/metro/bici, con alternativa barata.</p>
+              <div class="mt-4 text-sm text-slate-500">Tiempo: 30 min · Coste: 2–5 €</div>
+            </div>
+
+            <div class="p-6 rounded-3xl bg-white border border-slate-200">
+              <div class="text-xs text-slate-500">Ejemplo de reto</div>
+              <div class="mt-1 text-lg font-bold">“Conexión sin presión”</div>
+              <p class="mt-2 text-slate-600">Un plan sencillo: café + pregunta guía para romper el hielo en 15 minutos.</p>
+              <div class="mt-4 text-sm text-slate-500">Tiempo: 60 min · Coste: 2–4 €</div>
+            </div>
+
+            <div class="p-6 rounded-3xl bg-white border border-slate-200">
+              <div class="text-xs text-slate-500">Ejemplo de reto</div>
+              <div class="mt-1 text-lg font-bold">“Una cosa práctica”</div>
+              <p class="mt-2 text-slate-600">Checklist para un trámite (banco, médico, papeles) con consejos de otros expatriados.</p>
+              <div class="mt-4 text-sm text-slate-500">Tiempo: 20 min · Coste: 0 €</div>
+            </div>
+          </div>
+
+          <div class="mt-6 p-6 rounded-3xl bg-gradient-to-r from-slate-900 to-slate-800 text-white">
+            <div class="flex flex-col sm:flex-row gap-4 sm:items-center sm:justify-between">
+              <div>
+                <div class="text-lg font-extrabold">¿Quieres acceso a la beta de SettleQuest?</div>
+                <div class="text-white/80 text-sm mt-1">Déjanos tu correo y tu ciudad. Te contactamos.</div>
+              </div>
+              <a href="#contacto" class="inline-flex justify-center items-center px-5 py-3 rounded-2xl bg-white text-slate-900 font-semibold hover:bg-slate-100">
+                Ir al formulario
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Para quién -->
+  <section id="para-quien" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-extrabold tracking-tight">¿Para quién es?</h2>
+        <p class="mt-3 text-slate-600">Especialmente útil si te identificas con alguno de estos perfiles.</p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-3xl border border-slate-200 bg-slate-50">
+          <div class="font-bold">Profesional “recién llegado”</div>
+          <p class="mt-2 text-sm text-slate-600">Quieres empezar a moverte y entender tu ciudad sin sentirte perdido.</p>
+        </div>
+        <div class="p-6 rounded-3xl border border-slate-200 bg-slate-50">
+          <div class="font-bold">Introvertido/a</div>
+          <p class="mt-2 text-sm text-slate-600">Prefieres planes simples, sin presión social, pero no quieres aislarte.</p>
+        </div>
+        <div class="p-6 rounded-3xl border border-slate-200 bg-slate-50">
+          <div class="font-bold">Con presupuesto ajustado</div>
+          <p class="mt-2 text-sm text-slate-600">Necesitas opciones baratas y consejos reales para ahorrar desde el día 1.</p>
+        </div>
+        <div class="p-6 rounded-3xl border border-slate-200 bg-slate-50">
+          <div class="font-bold">En modo “reinicio”</div>
+          <p class="mt-2 text-sm text-slate-600">Estás cansado de la rutina y necesitas motivación para explorar y conectar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios (mock) -->
+  <section class="py-16 sm:py-20 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-extrabold tracking-tight">Lo que la gente suele sentir</h2>
+        <p class="mt-3 text-slate-600">
+          Estos ejemplos están redactados para la landing (no son citas literales). Puedes sustituirlos por testimonios reales.
+        </p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-3xl bg-white border border-slate-200">
+          <p class="text-slate-700">“No sabía por dónde empezar. Un reto al día me quitó la sensación de bloqueo.”</p>
+          <div class="mt-4 text-sm text-slate-500">Expat profesional · 1er mes</div>
+        </div>
+        <div class="p-6 rounded-3xl bg-white border border-slate-200">
+          <p class="text-slate-700">“Me dio ideas baratas y útiles. Y al compartirlas, conocí gente sin forzar nada.”</p>
+          <div class="mt-4 text-sm text-slate-500">Remoto · Presupuesto ajustado</div>
+        </div>
+        <div class="p-6 rounded-3xl bg-white border border-slate-200">
+          <p class="text-slate-700">“Me ayudó a ubicarme: barrio, rutinas y pequeños trámites. En semanas ya ‘encajaba’.”</p>
+          <div class="mt-4 text-sm text-slate-500">Reubicación · Nueva ciudad</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-extrabold tracking-tight">Preguntas frecuentes</h2>
+        <p class="mt-3 text-slate-600">Respuestas rápidas para reducir dudas antes del registro.</p>
+      </div>
+
+      <div class="mt-10 grid lg:grid-cols-2 gap-6">
+        <div class="p-6 rounded-3xl border border-slate-200 bg-slate-50">
+          <div class="font-bold">¿Es solo para turistas?</div>
+          <p class="mt-2 text-slate-600">
+            No. SettleQuest está pensado para gente que vive y trabaja en la ciudad y quiere asentarse de forma práctica y económica.
+          </p>
+        </div>
+        <div class="p-6 rounded-3xl border border-slate-200 bg-slate-50">
+          <div class="font-bold">¿Cuánto tiempo ocupa al día?</div>
+          <p class="mt-2 text-slate-600">
+            La mayoría de retos están diseñados para 30–60 minutos. Puedes pausar o cambiar el nivel de intensidad.
+          </p>
+        </div>
+        <div class="p-6 rounded-3xl border border-slate-200 bg-slate-50">
+          <div class="font-bold">¿Cuánto cuesta?</div>
+          <p class="mt-2 text-slate-600">
+            La beta puede ser gratuita. Los retos priorizan opciones de coste bajo y alternativas sin gasto.
+          </p>
+        </div>
+        <div class="p-6 rounded-3xl border border-slate-200 bg-slate-50">
+          <div class="font-bold">¿Cómo funciona la comunidad?</div>
+          <p class="mt-2 text-slate-600">
+            Se basa en apoyo entre pares: compartir tips y retos completados, y conectar con gente en la misma etapa.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto / Formulario -->
+  <section id="contacto" class="py-16 sm:py-20 bg-slate-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5">
+          <h2 class="text-3xl font-extrabold tracking-tight">Pide acceso a SettleQuest</h2>
+          <p class="mt-3 text-white/80">
+            Cuéntanos tu ciudad y situación. Te escribiremos con los siguientes pasos.
+          </p>
+
+          <div class="mt-6 p-5 rounded-3xl bg-white/5 border border-white/10">
+            <div class="text-sm text-white/80">Correo de contacto</div>
+            <a href="mailto:curbina099@gmail.com" class="mt-1 inline-block font-semibold underline">
+              curbina099@gmail.com
+            </a>
+            <div class="mt-4 text-xs text-white/60">
+              Si prefieres, también puedes escribirnos directamente por email con el asunto: “SettleQuest — Acceso beta”.
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="rounded-3xl bg-white text-slate-900 p-6 sm:p-8 border border-white/10">
+            <h3 class="text-xl font-extrabold">Formulario</h3>
+            <p class="mt-2 text-slate-600 text-sm">
+              Cuando me pases el endpoint, sustitúyelo en el atributo <span class="font-mono">action</span>.
+            </p>
+
+            <!-- FORMULARIO: pega aquí tu endpoint cuando lo tengas -->
+            <!-- Ejemplo de endpoint: https://formspree.io/f/xxxxx (Formspree) -->
+            <form
+              id="leadForm"
+              action="PEGAR_AQUI_TU_ENDPOINT"
+              method="POST"
+              class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4"
+            >
+              <div>
+                <label class="text-sm font-semibold" for="nombre">Nombre</label>
+                <input id="nombre" name="nombre" type="text" required
+                       class="mt-2 w-full rounded-2xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                       placeholder="Tu nombre" />
+              </div>
+
+              <div>
+                <label class="text-sm font-semibold" for="email">Email</label>
+                <input id="email" name="email" type="email" required
+                       class="mt-2 w-full rounded-2xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                       placeholder="tu@email.com" />
+              </div>
+
+              <div>
+                <label class="text-sm font-semibold" for="ciudad">Ciudad actual</label>
+                <input id="ciudad" name="ciudad" type="text" required
+                       class="mt-2 w-full rounded-2xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                       placeholder="Barcelona, Berlín, Sídney..." />
+              </div>
+
+              <div>
+                <label class="text-sm font-semibold" for="situacion">Situación</label>
+                <select id="situacion" name="situacion" required
+                        class="mt-2 w-full rounded-2xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white">
+                  <option value="" disabled selected>Selecciona una opción</option>
+                  <option>Recién llegado (0–3 meses)</option>
+                  <option>En adaptación (3–12 meses)</option>
+                  <option>Ya instalado, pero quiero reiniciar</option>
+                  <option>Me mudaré pronto</option>
+                </select>
+              </div>
+
+              <div class="sm:col-span-2">
+                <label class="text-sm font-semibold" for="objetivo">¿Qué te gustaría conseguir primero?</label>
+                <textarea id="objetivo" name="objetivo" rows="4" required
+                          class="mt-2 w-full rounded-2xl border border-slate-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                          placeholder="Ej: conocer gente sin presión, moverme barato, entender trámites, sentirme más estable..."></textarea>
+              </div>
+
+              <!-- Campo oculto útil para algunos endpoints (opcional) -->
+              <input type="hidden" name="proyecto" value="SettleQuest" />
+
+              <div class="sm:col-span-2 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
+                <button type="submit"
+                        class="inline-flex justify-center items-center px-6 py-3 rounded-2xl bg-slate-900 text-white font-semibold hover:bg-slate-800">
+                  Enviar
+                </button>
+                <div class="text-xs text-slate-500">
+                  Al enviar aceptas que te contactemos solo sobre SettleQuest.
+                </div>
+              </div>
+
+              <div id="formHint" class="sm:col-span-2 text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded-2xl px-4 py-3">
+                Falta el endpoint del formulario: sustituye <span class="font-mono">PEGAR_AQUI_TU_ENDPOINT</span> por el endpoint que me darás.
+              </div>
+            </form>
+
+            <div class="mt-6 text-xs text-slate-500">
+              Nota: Si usas un servicio tipo Formspree, el <span class="font-mono">action</span> debe ser una URL completa.
+              Un ejemplo típico es <span class="font-mono">https://formspree.io/f/ID</span>.[web:129]
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 bg-black text-white/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row gap-4 sm:items-center sm:justify-between">
+        <div class="text-sm">
+          <span class="font-semibold text-white">SettleQuest</span>
+          <span class="mx-2">·</span>
+          <span>Ayuda para expatriados: rápido, económico y con comunidad</span>
+        </div>
+        <div class="text-sm">
+          <a class="hover:text-white underline" href="mailto:curbina099@gmail.com">curbina099@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="mt-6 text-xs text-white/50">
+        © <span id="year"></span> SettleQuest. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Año automático
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Si el endpoint no se ha reemplazado, evitamos enviar para que no falle silenciosamente.
+    const form = document.getElementById('leadForm');
+    const hint = document.getElementById('formHint');
+    form.addEventListener('submit', function (e) {
+      if (form.action.includes('PEGAR_AQUI_TU_ENDPOINT')) {
+        e.preventDefault();
+        hint.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        hint.classList.remove('bg-amber-50','border-amber-200','text-amber-700');
+        hint.classList.add('bg-red-50','border-red-200','text-red-700');
+        hint.innerHTML = 'Aún no has pegado el endpoint del formulario. Sustituye <span class="font-mono">PEGAR_AQUI_TU_ENDPOINT</span> por tu endpoint y vuelve a intentar.';
+      }
+    });
+  </script>
+</body>
+</html>
